@@ -30,6 +30,8 @@ Contiene los accesos directos colapsados (iconos) a las secciones principales de
 ## 1. Módulo: Site (Sitio)
 
 ![alt text](image-5.png)
+
+
 Proporciona accesos directos a las tareas de gestión de contenido más frecuentes (muchos incluyen un botón **`+`** para crear un elemento nuevo directamente):
 * **Users (Usuarios):** Administrar los usuarios registrados en el sitio, sus roles y permisos.
 * **Articles (Artículos):** Crear, editar, publicar o eliminar las páginas y entradas de contenido del sitio web.
